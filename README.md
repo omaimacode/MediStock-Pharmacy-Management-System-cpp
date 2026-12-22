@@ -31,7 +31,7 @@ The system currently includes five medicines:
 ## ▶️ How to Run
 
 1. Clone or download this repository.
-2. Open `My_pharmacy.cpp` in a C++ IDE or code editor.
+2. Open `main.cpp` in a C++ IDE or code editor.
 3. Compile and run the program using a C++ compiler.
 
 ## 📌 Project Notes
